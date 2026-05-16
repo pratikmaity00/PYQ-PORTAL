@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body>
+    <header>
+        <nav class="bg-green-200">
+            <div class="container">
+                <div id="navbar" class="flex justify-between items-center">
+                    <div><a href="index.html"><img class="w-40" src="./images/clg-logo.png" alt=""></div>
+                    <ul class="hidden md:flex gap-8">
+                        <li><a class="text-xl font-medium hover:text-amber-600 transition" href="index.html">Home</a></li>
+                        <li><a class="text-xl font-medium active" href="#">Student</a></li>
+                    </ul>
+                    <div class="md:hidden">
+                        <button id="menubar" class="text-3xl text-amber-600"><i class="ri-menu-line"></i></button>
+                        <button id="closeicon" class="hidden text-3xl text-amber-600"><i class="ri-close-line"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- NAVMENU MOBILE -->
+            <div id="mobnav" class="hidden bg-green-200 py-3 border-t border-t-green-900">
+                <ul class="flex flex-col justify-between items-center gap-5">
+                    <li><a class="text-xl font-medium hover:text-amber-600 transition" href="index.html">Home</a></li>
+                    <li><a class="text-xl font-medium hover:text-amber-600 transition" href="#">Student</a></li>
+                </ul>
+            </div>
+    </header>
+
+    <main>
+        <section class="py-24">
+            <div class="container">
+                <div class="text-center mb-8 bg-slate-300 px-7 py-3 rounded-lg">
+                    <h1 class="text-lg sm:text-2xl font-medium mb-4">Welcome to Student Pannel</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore quia iure maiores quo commodi, non cumque exercitationem numquam dolores, pariatur aspernatur, quam corrupti eos consequuntur architecto? Cumque tempore, repellendus atque deserunt reiciendis possimus eum nulla?Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptate unde dolorem mollitia perferendis, odit beatae vel nihil fugit corrupti laboriosam magnam ipsum illo doloremque nostrum rerum harum dicta ducimus accusantium!</p>
+                </div>
+                <form id="fetchForm" class="bg-amber-200 p-4 rounded-lg mb-8">
+                    <div class="flex flex-col lg:flex-row lg:justify-between mb-5">
+                        <div class="flex flex-col lg:flex-row lg:items-center gap-3">
+                                <label class="text-lg font-medium" for="course">Course</label>
+                                <select class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" name="course" id="course" required>
+                                    <option value="unkown">Select Course</option>
+                                    <option value="M.Tech">M.Tech</option>
+                                    <option value="B.Tech">B.Tech</option>
+                                    <option value="MCA">MCA</option>
+                                    <option value="BCA">BCA</option>
+                                    <option value="MBA">MBA</option>
+                                    <option value="BBA">BBA</option>
+                                </select>
+                            </div>
+
+                            <div class="flex flex-col lg:flex-row lg:items-center gap-3">
+                                <label class="text-lg font-medium" for="stream">Stream</label>
+                                <select class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" name="stream" id="stream" required>
+                                    <option value="default">Select Stream</option>
+                                    <optgroup label="M.Tech">
+                                        <option value="CSE DATA SCINCE">CSE DATA SCINCE</option>
+                                        <option value="CSE CYBER SECURITY">CSE CYBER SECURITY</option>
+                                    </optgroup>
+                                    <optgroup label="B.Tech">
+                                        <option value="CSE">CSE</option>
+                                        <option value="CSBS">CSBS</option>
+                                        <option value="CSIT">CSIT</option>
+                                        <option value="CSE AI.ML">CSE AI.ML</option>
+                                    </optgroup>
+                                    <optgroup label="MCA">
+                                        <option value="DATA SCIENCE">DATA SCIENCE</option>
+                                        <option value="ROBOTICS">ROBOTICS</option>
+                                    </optgroup>
+                                    <optgroup label="BCA">
+                                        <option value="BCA Hons">BCA Hons</option>
+                                        <option value="BCA CS">BCA CS</option>
+                                    </optgroup>
+                                    <optgroup label="MBA">
+                                        <option value="HR">HR</option>
+                                        <option value="FINANACE">FINANACE</option>
+                                    </optgroup>
+                                    <optgroup label="BBA">
+                                        <option value="MARKETING">MARKETING</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div class="flex flex-col lg:flex-row lg:items-center gap-3">
+                                <label class="text-lg font-medium" for="semester">Semester</label>
+                                <select class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" name="semester" id="semester" required>
+                                    <option value="defualt">Select Semester</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                </select>
+                            </div>
+
+                            <div class="flex flex-col lg:flex-row lg:items-center gap-3">
+                                <label class="text-lg font-medium" for="year">Year</label>
+                                <input class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" type="text" name="year" id="year" placeholder="e.g - 2024" required>
+                            </div>
+                    </div>
+                    <div class="flex gap-4 justify-end">
+                        <button id="clear" type="button" class="bg-gray-300 px-6 py-2 rounded-sm text-lg hover:bg-gray-400 transition">Clear</button>
+                        <input class="bg-green-400 px-6 py-2 rounded-sm text-lg hover:bg-green-500 transition" type="submit" value="Search">
+                    </div>       
+                </form>
+                <div id="result" class="border border-dotted border-amber-600 p-4  rounded-lg flex flex-col gap-3">
+                    <!-- content come -->
+                    <!-- <div class="rounded-lg bg-pink-100 p-4 flex justify-between">
+                        <ul class="flex flex-col gap-3 md:flex-row">
+                            <li class="bg-lime-300 px-4 py-2 rounded-md text-md font-medium">B.Tech</li>
+                            <li class="bg-amber-300 px-4 py-2 rounded-md text-md font-medium">CSE</li>
+                            <li class="bg-red-300 px-4 py-2 rounded-md text-md font-medium">SEM - 1</li>
+                            <li class="bg-indigo-300 px-4 py-2 rounded-md text-md font-medium">DSA</li>
+                            <li class="bg-green-300 px-4 py-2 rounded-md text-md font-medium">2024</li>
+                        </ul>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-md text-md font-medium hover:bg-indigo-600 transition"><span>Download</span> <span><i class="ri-file-download-line"></i></span></button>
+                    </div>
+                </div> -->
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-green-200 py-7">
+        <div class="text-center">
+            <p class="text-sm sm:text-lg font-medium">Made by Pratik</p>
+        </div>
+    </footer>
+    <script src="./js/student.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>

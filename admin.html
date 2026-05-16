@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Pannel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body>
+     <header>
+        <nav class="bg-green-200">
+            <div class="container">
+                <div id="navbar" class="flex justify-between items-center">
+                    <div><a href="index.html"><img class="w-40" src="./images/clg-logo.png" alt=""></div>
+                    <ul class="hidden md:flex gap-8">
+                        <li><a class="text-xl font-medium  hover:text-amber-600 transition" href="index.html">Home</a></li>
+                        <li><a class="text-xl font-medium hover:text-amber-600 transition" href="student.html">Student</a></li>
+                        <li><a class="text-xl font-medium active " href="index.html"><span>Logout</span> <span><i class="ri-logout-box-line"></i></span></a></li>
+                    </ul>
+                    <div class="md:hidden">
+                        <button id="menubar" class="text-3xl text-amber-600"><i class="ri-menu-line"></i></button>
+                        <button id="closeicon" class="hidden text-3xl text-amber-600"><i class="ri-close-line"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- NAVMENU MOBILE -->
+            <div id="mobnav" class="hidden bg-green-200 py-3 border-t border-t-green-900">
+                <ul class="flex flex-col justify-between items-center gap-5">
+                    <li><a class="text-xl font-medium hover:text-amber-600 transition" href="index.html">Home</a></li>
+                    <li><a class="text-xl font-medium hover:text-amber-600 transition" href="student.html">Student</a></li>
+                    <li><a class="text-xl font-medium hover:text-amber-600 transition" href="index.html">Logout</a></li>
+                </ul>
+            </div>
+    </header>
+
+    <main>
+        <section class="commonPadding">
+            <div class="container">
+                <div class="text-center mb-8">
+                    <h1 class="text-lg sm:text-2xl font-medium bg-slate-300 px-7 py-3 rounded-lg">Welcome to Admin Pannel</h1>
+                </div>
+                <div class="flex flex-col lg:flex-row gap-5 h-full">
+                    <div class="rounded-xl p-3 sm:p-5 bg-pink-100 flex-1">
+                        <div class="mb-5">
+                            <h2 class="text-lg sm:text-2xl font-semibold">Upload Papers</h2>
+                        </div>
+                        <form id="uploadForm">
+                            <div class="flex flex-col gap-3 mb-3">
+                                <label class="text-lg font-medium" for="course">Course</label>
+                                <select class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" name="course" id="course" required>
+                                    <option value="unkown">Select Course</option>
+                                    <option value="M.Tech">M.Tech</option>
+                                    <option value="B.Tech">B.Tech</option>
+                                    <option value="MCA">MCA</option>
+                                    <option value="BCA">BCA</option>
+                                    <option value="MBA">MBA</option>
+                                    <option value="BBA">BBA</option>
+                                </select>
+                            </div>
+
+                            <div class="flex flex-col gap-3 mb-3">
+                                <label class="text-lg font-medium" for="stream">Stream</label>
+                                <select class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" name="stream" id="stream" required>
+                                    <option value="default">Select Stream</option>
+                                    <optgroup label="M.Tech">
+                                        <option value="CSE DATA SCINCE">CSE DATA SCINCE</option>
+                                        <option value="CSE CYBER SECURITY">CSE CYBER SECURITY</option>
+                                    </optgroup>
+                                    <optgroup label="B.Tech">
+                                        <option value="CSE">CSE</option>
+                                        <option value="CSBS">CSBS</option>
+                                        <option value="CSIT">CSIT</option>
+                                        <option value="CSE AI.ML">CSE AI.ML</option>
+                                    </optgroup>
+                                    <optgroup label="MCA">
+                                        <option value="DATA SCIENCE">DATA SCIENCE</option>
+                                        <option value="ROBOTICS">ROBOTICS</option>
+                                    </optgroup>
+                                    <optgroup label="BCA">
+                                        <option value="BCA Hons">BCA Hons</option>
+                                        <option value="BCA CS">BCA CS</option>
+                                    </optgroup>
+                                    <optgroup label="MBA">
+                                        <option value="HR">HR</option>
+                                        <option value="FINANACE">FINANACE</option>
+                                    </optgroup>
+                                    <optgroup label="BBA">
+                                        <option value="MARKETING">MARKETING</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div class="flex flex-col gap-3 mb-3">
+                                <label class="text-lg font-medium" for="semester">Semester</label>
+                                <select class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" name="semester" id="semester" required>
+                                    <option value="defualt">Select Semester</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                </select>
+                            </div>
+
+                            <div class="flex flex-col gap-3 mb-3">
+                                <label class="text-lg font-medium" for="year">Year</label>
+                                <input class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" type="text" name="year" id="year" placeholder="e.g - 2024" required>
+                            </div>
+
+                            <div class="flex flex-col gap-3 mb-3">
+                                <label class="text-lg font-medium" for="subjcet">Subject</label>
+                                <input class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" type="text" name="subjcet" id="subject" placeholder="e.g - Data Structures & Algoriths" required>
+                            </div>
+
+                            <div class="flex flex-col gap-3 mb-3">
+                                <label class="text-lg font-medium" for="file">Upload File</label>
+                                <input class="border px-3 py-2 rounded-lg bg-amber-50 focus:outline-amber-500" type="text" name="file" id="file" placeholder="File Link" required>
+                            </div>
+
+                            <input id="submitBtn" class="primaryBtn w-full" type="submit" value="Upload">
+                        </form>
+                    </div>
+                    <div class="rounded-xl p-3 sm:p-5 bg-indigo-100 flex-1">
+                        <div class="mb-5">
+                            <h2 class="text-lg sm:text-2xl font-semibold">Uploaded Papers</h2>
+                        </div>
+
+                        <!-- Swiper -->
+                        <div class="swiper mySwiper w-full h-[600px]">
+                            <div id="swiperWrapper" class="swiper-wrapper">
+                                <!-- <div class="swiper-slide">
+                                    <div class="rounded-lg bg-amber-100 p-3 flex justify-between">
+                                        <ul class="flex flex-col gap-2 text-md font-medium">
+                                            <li>Course : B.Tech</li>
+                                            <li>Branch : CST</li>
+                                            <li>Subject : DSA</li>
+                                            <li>Semester : 4</li>
+                                            <li>Year : 2025</li>
+                                        </ul>
+                            
+                                        <div class="inline-flex flex-col justify-between">
+                                            <button class="rounded-md px-5 py-1 text-lg text-white bg-lime-500 cursor-pointer hover:bg-lime-700 transition"><span>View</span> <span><i class="ri-eye-line"></i></span></button>
+                                            <button class="rounded-md px-5 py-1 text-lg text-white bg-sky-500 cursor-pointer hover:bg-sky-700 transition"><span>Edit</span> <span><i class="ri-settings-5-line"></i></span></button>
+                                            <button class="rounded-md px-5 py-1 text-lg text-white bg-red-600 cursor-pointer hover:bg-red-700 transition"><span>Delete</span> <span><i class="ri-delete-bin-line"></i></span></button>
+                                        </div>
+                                    </div>
+                                </div>   -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-green-200 py-7">
+        <div class="text-center">
+            <p class="text-sm sm:text-lg font-medium">Made by Pratik</p>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./js/swiper.js"></script>
+    <script src="./js/admin.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>

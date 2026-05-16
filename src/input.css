@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@utility container {
+    max-width: 1320px;
+    margin:auto;
+    padding-inline: 16px;
+}
+
+@layer components {
+    .active {
+        @apply bg-amber-600 px-4 py-2 rounded-2xl text-white;
+    }
+    .commonPadding {
+        @apply py-16;
+    }
+    .primaryBtn {
+        @apply px-4 py-2 rounded-xl bg-pink-500 text-white text-lg transition;
+    }
+    .primaryBtn:hover {
+        @apply bg-black;
+    }
+}

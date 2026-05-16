@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body>
+    <section>
+        <div class="container flex justify-center items-center h-[100vh]">
+            <form class="bg-green-100 rounded-2xl p-5 max-w-[600px] w-full m-auto">
+                <div class="flex flex-col gap-3 mb-4">
+                    <label class="text-lg font-medium" for="username">Username</label>
+                    <input class="border px-3 py-2 rounded-lg focus:outline-amber-500" type="text" name="username" id="username" placeholder="Jhon Doe" required>
+                </div>
+
+                <div class="flex flex-col gap-3 mb-4">
+                    <label class="text-lg font-medium" for="password">Password</label>
+                    <input class="border px-3 py-2 rounded-lg focus:outline-amber-500" type="password" name="password" id="password" placeholder="*******" required>
+                </div>
+
+                <div id="error" class="hidden mb-4">
+                    <span class="text-red-500">Invalid Credentials</span>
+                </div>
+
+                <input class="primaryBtn w-full mb-4" type="submit" value="Login">
+
+                <a class="block w-full text-lg text-center bg-amber-600 px-3 py-2 rounded-2xl text-white hover:bg-black" href="index.html">Back To Home Page</a>
+            </form>
+        </div>
+    </section>
+    <script src="./js/login.js"></script>
+</body>
+</html>
